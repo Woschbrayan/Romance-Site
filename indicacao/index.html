@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Redirecionando...</title>
+  <meta http-equiv="refresh" content="0; url=/indicacao.html">
+</head>
+<body>
+  <script>
+    (function () {
+      var destino = '/indicacao.html' + (window.location.search || '') + (window.location.hash || '');
+      window.location.replace(destino);
+    })();
+  </script>
+  <p>Redirecionando para a página de indicação...</p>
+</body>
+</html>
